@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoryMap</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe src="https://uploads.knightlab.com/storymapjs/47bf8020ea7e7f17aecaf91adf0ac377/jejak-api-revolusi-1945/index.html" frameborder="0" width="100%" height="100%"></iframe>
+</body>
+</html>
